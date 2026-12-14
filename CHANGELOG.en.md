@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.2] - 2026-12-14
+
+#### Added
+- **Live Upload Telemetry**: Desktop app and web workspace now display transferred bytes, live upload speed, and estimated remaining time (ETA).
+- **Discord Media Embeds**: Password-free share links with videos or images now expose rich OpenGraph media preview metadata for Discord and messengers.
+
+#### Changed
+- **High-Contrast Desktop Typography**: Upgraded desktop app contrast and font weights for significantly sharper readability.
+
 ## [0.1.1] - 2026-12-14
 
 #### Fixed

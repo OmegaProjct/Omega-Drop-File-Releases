@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.2] - 2026-12-14
+
+#### Hinzugefügt
+- **Live-Upload-Telemetrie**: Desktop-App und Web-Bereich zeigen während großer Uploads übertragene Datenmenge, Geschwindigkeit (`MB/s`) und erwartete Restzeit an.
+- **Discord-Medienvorschau für Freigabe-Links**: Ungeschützte Links mit Videos oder Bildern liefern automatisch passende Vorschaudaten für Discord und andere Messenger (ohne Passwort-Links preiszugeben).
+
+#### Geändert
+- **Hoher Kontrast & kräftigere Schrift in der Desktop-App**: Dunkle Karten mit deutlich höherem Schriftkontrast, dickeren Schriftgewichten und besser lesbaren Abständen.
+
 ## [0.1.1] - 2026-12-14
 
 #### Behoben
