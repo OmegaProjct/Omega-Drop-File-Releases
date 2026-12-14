@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.1] - 2026-12-14
+
+#### Behoben
+- **Desktop-Anmeldung ohne Webseiten-Feld**: Das unnötige Server-Adressfeld auf dem Anmeldebildschirm wurde entfernt — die App verbindet sich direkt automatisch.
+- **Stabile Desktop-Verbindung**: Anmeldung, Transfer-Historie und Link-Löschung laufen nun direkt über den nativen Verbindungsdienst statt über den Browser-Kontext und beheben damit den `Failed to fetch`-Fehler.
+
 ## [0.1.0] - 2026-12-14
 
 #### Hinzugefügt

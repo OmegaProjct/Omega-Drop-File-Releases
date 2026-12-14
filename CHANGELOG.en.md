@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.1] - 2026-12-14
+
+#### Fixed
+- **Clean Desktop Sign-in**: Removed the unnecessary server URL field from the desktop sign-in screen so it connects automatically.
+- **Native Desktop Networking**: Moved sign-in, history loading, and transfer revocation into the native Rust HTTP client, resolving the `Failed to fetch` WebView error.
+
 ## [0.1.0] - 2026-12-14
 
 #### Added
